@@ -1,7 +1,8 @@
 {
-  "name": "practica-examen",
-  "private": true,
+  "name": "quizguard-es",
   "version": "1.0.0",
+  "description": "Practica 682 preguntas de ciberseguridad y redes desde el celular, incluso sin internet.",
+  "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",

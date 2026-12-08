@@ -1,6 +1,10 @@
-# Práctica de examen · Tecnología
+# QuizGuard
 
-App para practicar 682 preguntas de examen de seguridad y redes (Network Security, Criptografía, Redes Inalámbricas, FortiGate). Pensada para el celular, se instala como app y **funciona sin internet**.
+Practica 682 preguntas de ciberseguridad y redes desde el celular, incluso sin internet.
+
+**Demo:** https://quizguard-es.vercel.app
+
+Cursos: Network Security, Criptografía Aplicada, Seguridad de Redes Inalámbricas, FortiGate Infraestructura y FortiGate Security.
 
 - Respuesta inmediata con la explicación de cada pregunta
 - Fases por curso o el curso completo, con opción de mezclar el orden
@@ -25,7 +29,7 @@ npm run format    # formatea el código con Prettier
 
 1. Sube este proyecto a un repositorio de GitHub:
    ```bash
-   git remote add origin https://github.com/TU_USUARIO/practica-examen.git
+   git remote add origin https://github.com/devjhoncutipa-code/quizguard-es.git
    git push -u origin main
    ```
 2. En [vercel.com/new](https://vercel.com/new) importa el repositorio. Vercel detecta Vite y usa la configuración de `vercel.json`; no hay que cambiar nada.
