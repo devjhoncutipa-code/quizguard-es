@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Práctica de examen · Tecnología</title>
+    <meta
+      name="description"
+      content="Practica preguntas de examen de seguridad y redes desde el celular, también sin internet."
+    />
+
+    <!-- Logo de la página -->
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- App instalable -->
+    <meta name="theme-color" content="#f8fafc" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Práctica" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+    <!-- Vista previa al compartir el enlace -->
+    <meta property="og:title" content="Práctica de examen · Tecnología" />
+    <meta property="og:description" content="682 preguntas de seguridad y redes. Funciona sin internet." />
+    <meta property="og:image" content="/pwa-512.png" />
+
+    <script>
+      // Tema claro por defecto; oscuro solo si el usuario lo eligió. Se aplica antes de pintar para evitar parpadeo.
+      try {
+        if (localStorage.getItem('th') === 'dark') {
+          document.documentElement.classList.add('dark')
+          document.querySelector('meta[name="theme-color"]').content = '#080a14'
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
